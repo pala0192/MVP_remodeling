@@ -1,0 +1,302 @@
+[
+  {
+    "date": "2024-04-08",
+    "ml_proba": 0.4324,
+    "agent_response": {
+      "signal": "STOP",
+      "confidence": 0.85,
+      "reason": "미국-이란 전쟁 진행, 이스라엘 공습경보 발령 등 중동 지정학적 리스크 심화로 글로벌 불확실성 급증. 반도체주 차익실현 매물 출회와 함께 시장 심리 악화로 롱 포지션 진입 부적절."
+    },
+    "result": {
+      "position": "NEUTRAL",
+      "size": 0.5,
+      "confidence": 0.85,
+      "reasoning": {
+        "ml_proba": 0.4324,
+        "agent_signal": "STOP",
+        "agent_conf": 0.85,
+        "agent_reason": "미국-이란 전쟁 진행, 이스라엘 공습경보 발령 등 중동 지정학적 리스크 심화로 글로벌 불확실성 급증. 반도체주 차익실현 매물 출회와 함께 시장 심리 악화로 롱 포지션 진입 부적절."
+      }
+    }
+  },
+  {
+    "date": "2024-04-09",
+    "ml_proba": 0.5497,
+    "agent_response": {
+      "signal": "GO",
+      "confidence": 0.75,
+      "reason": "코스피 200이 사상 최고치 근처에서 외국인 강한 매수세 지속 중이며, 반도체 재평가 초입 단계. 중동 긴장에도 불구하고 치명적 악재 없고 국내 경제 견조함. 단, 금리 인상 가능성과 외국인 차익실현 리스크 존재."
+    },
+    "result": {
+      "position": "LONG",
+      "size": 0.2748,
+      "confidence": 0.5497,
+      "reasoning": {
+        "ml_proba": 0.5497,
+        "agent_signal": "GO",
+        "agent_conf": 0.75,
+        "agent_reason": "코스피 200이 사상 최고치 근처에서 외국인 강한 매수세 지속 중이며, 반도체 재평가 초입 단계. 중동 긴장에도 불구하고 치명적 악재 없고 국내 경제 견조함. 단, 금리 인상 가능성과 외국인 차익실현 리스크 존재."
+      }
+    }
+  },
+  {
+    "date": "2024-04-11",
+    "ml_proba": 0.467,
+    "agent_response": {
+      "signal": "STOP",
+      "confidence": 0.85,
+      "reason": "미국-이란 전쟁 진행, 이스라엘 공습경보 등 중동 지정학적 리스크 심화로 글로벌 불확실성 급증. 반도체 차익실현 매물 출회와 함께 시장 심리 악화로 단기 조정 위험 높음."
+    },
+    "result": {
+      "position": "NEUTRAL",
+      "size": 0.5,
+      "confidence": 0.85,
+      "reasoning": {
+        "ml_proba": 0.467,
+        "agent_signal": "STOP",
+        "agent_conf": 0.85,
+        "agent_reason": "미국-이란 전쟁 진행, 이스라엘 공습경보 등 중동 지정학적 리스크 심화로 글로벌 불확실성 급증. 반도체 차익실현 매물 출회와 함께 시장 심리 악화로 단기 조정 위험 높음."
+      }
+    }
+  },
+  {
+    "date": "2024-04-12",
+    "ml_proba": 0.3397,
+    "agent_response": {
+      "signal": "STOP",
+      "confidence": 0.85,
+      "reason": "미국-이란 전쟁 진행 중, 이스라엘 공습경보 발령, 테헤란 미사일 착탄 등 치명적 지정학적 리스크가 현재 진행형. 반도체주 3%대 약세로 시장 불안정성 확대 중."
+    },
+    "result": {
+      "position": "SHORT",
+      "size": 0.6603,
+      "confidence": 0.85,
+      "reasoning": {
+        "ml_proba": 0.3397,
+        "agent_signal": "STOP",
+        "agent_conf": 0.85,
+        "agent_reason": "미국-이란 전쟁 진행 중, 이스라엘 공습경보 발령, 테헤란 미사일 착탄 등 치명적 지정학적 리스크가 현재 진행형. 반도체주 3%대 약세로 시장 불안정성 확대 중."
+      }
+    }
+  },
+  {
+    "date": "2024-04-15",
+    "ml_proba": 0.6113,
+    "agent_response": {
+      "signal": "STOP",
+      "confidence": 0.75,
+      "reason": "중동 지정학적 리스크 심화(미국-이란 전쟁, 이스라엘 공습, 미국 함대 파견)로 인한 불확실성 재부각 및 반도체주 차익실현 매물 출회로 시장 심리 악화. 현재 진행 중인 지정학적 위기는 글로벌 유가 급등 및 경제 불확실성 확대 위험."
+    },
+    "result": {
+      "position": "NEUTRAL",
+      "size": 0.5,
+      "confidence": 0.75,
+      "reasoning": {
+        "ml_proba": 0.6113,
+        "agent_signal": "STOP",
+        "agent_conf": 0.75,
+        "agent_reason": "중동 지정학적 리스크 심화(미국-이란 전쟁, 이스라엘 공습, 미국 함대 파견)로 인한 불확실성 재부각 및 반도체주 차익실현 매물 출회로 시장 심리 악화. 현재 진행 중인 지정학적 위기는 글로벌 유가 급등 및 경제 불확실성 확대 위험."
+      }
+    }
+  },
+  {
+    "date": "2024-04-16",
+    "ml_proba": 0.4759,
+    "agent_response": {
+      "signal": "GO",
+      "confidence": 0.72,
+      "reason": "외국인의 역대급 반도체 매수세와 코스피 7000 돌파로 긍정적 모멘텀 형성. 다만 과도한 반도체 쏠림과 차익실현 매물 출회 시작으로 조정 리스크 존재하나, 현재 치명적 거시악재(전쟁, 환율 급등) 없어 진입 가능."
+    },
+    "result": {
+      "position": "NEUTRAL",
+      "size": 0.0,
+      "confidence": 0.4759,
+      "reasoning": {
+        "ml_proba": 0.4759,
+        "agent_signal": "GO",
+        "agent_conf": 0.72,
+        "agent_reason": "외국인의 역대급 반도체 매수세와 코스피 7000 돌파로 긍정적 모멘텀 형성. 다만 과도한 반도체 쏠림과 차익실현 매물 출회 시작으로 조정 리스크 존재하나, 현재 치명적 거시악재(전쟁, 환율 급등) 없어 진입 가능."
+      }
+    }
+  },
+  {
+    "date": "2024-04-17",
+    "ml_proba": 0.6277,
+    "agent_response": {
+      "signal": "STOP",
+      "confidence": 0.75,
+      "reason": "미국-이란 전쟁 진행 중 중동 지정학적 리스크 심화로 유가 급등 및 글로벌 경제 불확실성 증가. 국내 반도체 강세에도 불구하고 거시경제 악재가 포트폴리오 리스크를 상쇄하기에 충분함."
+    },
+    "result": {
+      "position": "NEUTRAL",
+      "size": 0.5,
+      "confidence": 0.75,
+      "reasoning": {
+        "ml_proba": 0.6277,
+        "agent_signal": "STOP",
+        "agent_conf": 0.75,
+        "agent_reason": "미국-이란 전쟁 진행 중 중동 지정학적 리스크 심화로 유가 급등 및 글로벌 경제 불확실성 증가. 국내 반도체 강세에도 불구하고 거시경제 악재가 포트폴리오 리스크를 상쇄하기에 충분함."
+      }
+    }
+  },
+  {
+    "date": "2024-04-18",
+    "ml_proba": 0.471,
+    "agent_response": {
+      "signal": "STOP",
+      "confidence": 0.75,
+      "reason": "중동 미-이란 군사 긴장 심화(함대 파견, 제재 실시)로 지정학적 리스크 급증하고 있으며, 동시에 외국인의 반도체 대규모 순매도(삼성전자 2.8조, SK하이닉스 2.4조)로 시장 심리 악화. 유가 상승 압력과 글로벌 불확실성 확대로 롱 포지션 진입 시점으로 부적절."
+    },
+    "result": {
+      "position": "NEUTRAL",
+      "size": 0.5,
+      "confidence": 0.75,
+      "reasoning": {
+        "ml_proba": 0.471,
+        "agent_signal": "STOP",
+        "agent_conf": 0.75,
+        "agent_reason": "중동 미-이란 군사 긴장 심화(함대 파견, 제재 실시)로 지정학적 리스크 급증하고 있으며, 동시에 외국인의 반도체 대규모 순매도(삼성전자 2.8조, SK하이닉스 2.4조)로 시장 심리 악화. 유가 상승 압력과 글로벌 불확실성 확대로 롱 포지션 진입 시점으로 부적절."
+      }
+    }
+  },
+  {
+    "date": "2024-04-19",
+    "ml_proba": 0.4417,
+    "agent_response": {
+      "signal": "GO",
+      "confidence": 0.72,
+      "reason": "반도체 주도의 강세장세 지속, 외국인 매수세 강함, 증권가 강기 전망. 중동 지정학적 긴장 존재하나 협상 진행 중으로 급격한 악재 신호 없음."
+    },
+    "result": {
+      "position": "NEUTRAL",
+      "size": 0.0,
+      "confidence": 0.4417,
+      "reasoning": {
+        "ml_proba": 0.4417,
+        "agent_signal": "GO",
+        "agent_conf": 0.72,
+        "agent_reason": "반도체 주도의 강세장세 지속, 외국인 매수세 강함, 증권가 강기 전망. 중동 지정학적 긴장 존재하나 협상 진행 중으로 급격한 악재 신호 없음."
+      }
+    }
+  },
+  {
+    "date": "2024-04-22",
+    "ml_proba": 0.3391,
+    "agent_response": {
+      "signal": "STOP",
+      "confidence": 0.85,
+      "reason": "미국-이란 전쟁 심화로 중동 지정학적 리스크 급증. 이란 최고지도자 사망, 미국의 대규모 함대 파견 및 석유 제재로 유가 급등 우려 및 글로벌 경제 불확실성 확대. 반도체 강세에도 불구하고 거시 악재가 우선."
+    },
+    "result": {
+      "position": "SHORT",
+      "size": 0.6609,
+      "confidence": 0.85,
+      "reasoning": {
+        "ml_proba": 0.3391,
+        "agent_signal": "STOP",
+        "agent_conf": 0.85,
+        "agent_reason": "미국-이란 전쟁 심화로 중동 지정학적 리스크 급증. 이란 최고지도자 사망, 미국의 대규모 함대 파견 및 석유 제재로 유가 급등 우려 및 글로벌 경제 불확실성 확대. 반도체 강세에도 불구하고 거시 악재가 우선."
+      }
+    }
+  },
+  {
+    "date": "2024-04-23",
+    "ml_proba": 0.6866,
+    "agent_response": {
+      "signal": "STOP",
+      "confidence": 0.85,
+      "reason": "미국-이란 전쟁 격화로 중동 에너지 공급 차단 우려, 국제유가 급등, 인플레이션 재부각, 미국 국채금리 급등 등 치명적 거시경제 악재 발생. 외국인 3거래일 연속 순매도 진행 중으로 시장 심리 악화."
+    },
+    "result": {
+      "position": "NEUTRAL",
+      "size": 0.5,
+      "confidence": 0.85,
+      "reasoning": {
+        "ml_proba": 0.6866,
+        "agent_signal": "STOP",
+        "agent_conf": 0.85,
+        "agent_reason": "미국-이란 전쟁 격화로 중동 에너지 공급 차단 우려, 국제유가 급등, 인플레이션 재부각, 미국 국채금리 급등 등 치명적 거시경제 악재 발생. 외국인 3거래일 연속 순매도 진행 중으로 시장 심리 악화."
+      }
+    }
+  },
+  {
+    "date": "2024-04-24",
+    "ml_proba": 0.4634,
+    "agent_response": {
+      "signal": "STOP",
+      "confidence": 0.85,
+      "reason": "미국-이란 전쟁 심화, 이란 최고지도자 사망으로 중동 긴장 고조. 원유 공급 차단 우려로 국제유가 급등 및 인플레이션 재부각. 외국인 3일 연속 순매도 진행 중으로 시장 심리 악화. 치명적 거시 악재로 판단."
+    },
+    "result": {
+      "position": "NEUTRAL",
+      "size": 0.5,
+      "confidence": 0.85,
+      "reasoning": {
+        "ml_proba": 0.4634,
+        "agent_signal": "STOP",
+        "agent_conf": 0.85,
+        "agent_reason": "미국-이란 전쟁 심화, 이란 최고지도자 사망으로 중동 긴장 고조. 원유 공급 차단 우려로 국제유가 급등 및 인플레이션 재부각. 외국인 3일 연속 순매도 진행 중으로 시장 심리 악화. 치명적 거시 악재로 판단."
+      }
+    }
+  },
+  {
+    "date": "2024-04-25",
+    "ml_proba": 0.2227,
+    "agent_response": {
+      "signal": "STOP",
+      "confidence": 0.85,
+      "reason": "중동 미국-이란 전쟁 심화로 지정학적 리스크 극대화. 이스라엘 공격, 함대 파견, 석유 제재 등 치명적 거시 악재 다수 존재. 반도체 강세에도 불구하고 글로벌 경제 불확실성 급증으로 롱 포지션 진입 부적절."
+    },
+    "result": {
+      "position": "SHORT",
+      "size": 0.7773,
+      "confidence": 0.85,
+      "reasoning": {
+        "ml_proba": 0.2227,
+        "agent_signal": "STOP",
+        "agent_conf": 0.85,
+        "agent_reason": "중동 미국-이란 전쟁 심화로 지정학적 리스크 극대화. 이스라엘 공격, 함대 파견, 석유 제재 등 치명적 거시 악재 다수 존재. 반도체 강세에도 불구하고 글로벌 경제 불확실성 급증으로 롱 포지션 진입 부적절."
+      }
+    }
+  },
+  {
+    "date": "2024-04-26",
+    "ml_proba": 0.3567,
+    "agent_response": {
+      "signal": "STOP",
+      "confidence": 0.75,
+      "reason": "중동 미국-이란 전쟁 심화(함대 파견, 석유 제재, 공습 경보)로 인한 지정학적 리스크 급증. 반도체 차익실현 매물 출회로 코스피 200 주요 구성종목 약세. 불확실성 재부각으로 시장 심리 악화 중."
+    },
+    "result": {
+      "position": "SHORT",
+      "size": 0.6433,
+      "confidence": 0.75,
+      "reasoning": {
+        "ml_proba": 0.3567,
+        "agent_signal": "STOP",
+        "agent_conf": 0.75,
+        "agent_reason": "중동 미국-이란 전쟁 심화(함대 파견, 석유 제재, 공습 경보)로 인한 지정학적 리스크 급증. 반도체 차익실현 매물 출회로 코스피 200 주요 구성종목 약세. 불확실성 재부각으로 시장 심리 악화 중."
+      }
+    }
+  },
+  {
+    "date": "2024-04-29",
+    "ml_proba": 0.4452,
+    "agent_response": {
+      "signal": "GO",
+      "confidence": 0.65,
+      "reason": "원화 약세 완화, 반도체 외국인 매수세 유입 등 긍정적 신호가 있으나, 중동 지정학적 긴장과 미국 무역 보호주의 확산으로 인한 불확실성이 존재. 현재 시장은 눈치보기 장세이지만 치명적 악재는 없는 상태."
+    },
+    "result": {
+      "position": "NEUTRAL",
+      "size": 0.0,
+      "confidence": 0.4452,
+      "reasoning": {
+        "ml_proba": 0.4452,
+        "agent_signal": "GO",
+        "agent_conf": 0.65,
+        "agent_reason": "원화 약세 완화, 반도체 외국인 매수세 유입 등 긍정적 신호가 있으나, 중동 지정학적 긴장과 미국 무역 보호주의 확산으로 인한 불확실성이 존재. 현재 시장은 눈치보기 장세이지만 치명적 악재는 없는 상태."
+      }
+    }
+  }
+]

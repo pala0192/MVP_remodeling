@@ -1,0 +1,209 @@
+{
+  "experiment": "v2 Walk-Forward Validation",
+  "design": {
+    "v2_definition": "전체 데이터 + 지수 감쇠 가중치 (half_life=126)",
+    "validation_method": "Walk-Forward (각 창은 직전 데이터로만 학습, 검증 창 hold-out)",
+    "n_windows": 11,
+    "window_size_days": 15,
+    "total_validation_days": 165
+  },
+  "test_periods": [
+    {
+      "window": 1,
+      "label": "2023-07",
+      "start": "2023-07-03",
+      "end": "2023-07-21",
+      "train_days": 283
+    },
+    {
+      "window": 2,
+      "label": "2023-10",
+      "start": "2023-10-04",
+      "end": "2023-10-25",
+      "train_days": 345
+    },
+    {
+      "window": 3,
+      "label": "2024-01",
+      "start": "2024-01-02",
+      "end": "2024-01-22",
+      "train_days": 405
+    },
+    {
+      "window": 4,
+      "label": "2024-04",
+      "start": "2024-04-01",
+      "end": "2024-04-22",
+      "train_days": 466
+    },
+    {
+      "window": 5,
+      "label": "2024-07",
+      "start": "2024-07-01",
+      "end": "2024-07-19",
+      "train_days": 526
+    },
+    {
+      "window": 6,
+      "label": "2024-10",
+      "start": "2024-10-02",
+      "end": "2024-10-24",
+      "train_days": 588
+    },
+    {
+      "window": 7,
+      "label": "2025-01",
+      "start": "2025-01-02",
+      "end": "2025-01-22",
+      "train_days": 649
+    },
+    {
+      "window": 8,
+      "label": "2025-04",
+      "start": "2025-04-01",
+      "end": "2025-04-21",
+      "train_days": 707
+    },
+    {
+      "window": 9,
+      "label": "2025-07",
+      "start": "2025-07-01",
+      "end": "2025-07-21",
+      "train_days": 767
+    },
+    {
+      "window": 10,
+      "label": "2025-10",
+      "start": "2025-10-01",
+      "end": "2025-10-28",
+      "train_days": 832
+    },
+    {
+      "window": 11,
+      "label": "2026-01",
+      "start": "2026-01-02",
+      "end": "2026-01-22",
+      "train_days": 891
+    }
+  ],
+  "configs": {
+    "baseline": {
+      "label": "Baseline (균등 가중치)",
+      "use_decay": false,
+      "threshold": 0.5
+    },
+    "v2_decay": {
+      "label": "v2 (HL=126, 전체 데이터 + 가중치)",
+      "use_decay": true,
+      "half_life": 126,
+      "threshold": 0.48
+    }
+  },
+  "params_v2": {
+    "n_estimators": 500,
+    "learning_rate": 0.01,
+    "colsample_bytree": 0.8,
+    "objective": "binary:logistic",
+    "eval_metric": "logloss",
+    "random_state": 42,
+    "max_depth": 5,
+    "subsample": 0.8,
+    "min_child_weight": 3
+  },
+  "aggregate": [
+    {
+      "config": "baseline",
+      "label": "Baseline (균등 가중치)",
+      "acc_mean": 0.6606060606060605,
+      "acc_std": 0.20588227577530943,
+      "acc_min": 0.3333333333333333,
+      "acc_max": 1.0,
+      "acc_median": 0.6666666666666666,
+      "prec_mean": 0.6254591368227732,
+      "prec_std": 0.2865683288804565,
+      "prec_min": 0.0,
+      "prec_max": 1.0,
+      "recall_mean": 0.7014430014430015,
+      "recall_std": 0.3043034479672294,
+      "f1_mean": 0.6485739141241533,
+      "f1_std": 0.28037996986305525,
+      "sep_mean": 0.14005317742174322,
+      "sep_std": 0.204405826045464,
+      "sep_min": -0.07760921120643616,
+      "sep_max": 0.5731663703918457,
+      "n_buy_avg": 9.272727272727273,
+      "periods_above_50_acc": 8,
+      "periods_above_60_prec": 6,
+      "periods_above_05_sep": 5
+    },
+    {
+      "config": "v2_decay",
+      "label": "v2 (HL=126, 전체 데이터 + 가중치)",
+      "acc_mean": 0.7333333333333333,
+      "acc_std": 0.1729132438507528,
+      "acc_min": 0.5333333333333333,
+      "acc_max": 1.0,
+      "acc_median": 0.6666666666666666,
+      "prec_mean": 0.6902536857082312,
+      "prec_std": 0.2207535372422312,
+      "prec_min": 0.4,
+      "prec_max": 1.0,
+      "recall_mean": 0.7841991341991342,
+      "recall_std": 0.2475654968886299,
+      "f1_mean": 0.7186729140078423,
+      "f1_std": 0.21985190926690523,
+      "sep_mean": 0.2729567722840743,
+      "sep_std": 0.3113499210193805,
+      "sep_min": -0.041989266872406006,
+      "sep_max": 0.8762189149856567,
+      "n_buy_avg": 9.090909090909092,
+      "periods_above_50_acc": 11,
+      "periods_above_60_prec": 6,
+      "periods_above_05_sep": 8
+    }
+  ],
+  "pair_comparison": {
+    "accuracy": {
+      "v2_wins": 7,
+      "baseline_wins": 1,
+      "ties": 3
+    },
+    "precision": {
+      "v2_wins": 8,
+      "baseline_wins": 1,
+      "ties": 2
+    },
+    "separation": {
+      "v2_wins": 10,
+      "baseline_wins": 1,
+      "ties": 0
+    }
+  },
+  "pass_criteria": {
+    "mean_accuracy": 0.58,
+    "mean_precision": 0.63,
+    "min_accuracy": 0.47,
+    "std_accuracy": 0.15,
+    "sep_periods_min": 6
+  },
+  "verdicts": {
+    "baseline": {
+      "n_pass": 1,
+      "verdict": "❌ 실패",
+      "p1": true,
+      "p2": false,
+      "p3": false,
+      "p4": false,
+      "p5": false
+    },
+    "v2_decay": {
+      "n_pass": 4,
+      "verdict": "⚠️ 부분",
+      "p1": true,
+      "p2": true,
+      "p3": true,
+      "p4": false,
+      "p5": true
+    }
+  }
+}

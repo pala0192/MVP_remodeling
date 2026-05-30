@@ -1,0 +1,10 @@
+{
+  "test_start_date": "2024-04-08",
+  "test_end_date": "2024-04-29",
+  "train_end_date": "2024-04-05",
+  "model_version": "v2",
+  "half_life_days": 126,
+  "threshold": 0.48,
+  "train_days": 471,
+  "test_days": 15
+}
